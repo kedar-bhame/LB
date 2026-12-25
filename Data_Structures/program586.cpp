@@ -50,7 +50,7 @@ void Queue :: enqueue(int iNo)
     {
         temp = first;
 
-        while(temp->next != NULL);
+        while(temp->next != NULL)
         {
             temp = temp->next;
         }

@@ -1,0 +1,10 @@
+This folder named as "OwnLib" is just a collection of program of 6 program as mention below. 
+Nothing extra added in this below code files.
+
+Sr  file name       Inspire from program NO
+1   SinglyLL    ->  program525.cpp
+2   SinglyCL    ->  program541.cpp
+3   DoublyLL    ->  program526.cpp
+4   DoublyCL    ->  program553.cpp
+5   Stack       ->  program591.cpp
+6   Queue       ->  program586.cpp
