@@ -1,5 +1,5 @@
 // SinglyCLX
-// copy of program541.cpp
+// copy of SinglyCL.cpp
 // Done
 // Done Snode
 
@@ -13,15 +13,12 @@ struct Snode
     struct Snode *next;
 };
 
-typedef struct Snode NODE;
-typedef struct Snode* PNODE;
-
 #pragma pack(1)
 class SinglyCL
 {
     public:
-        PNODE first;
-        PNODE last;
+        struct Snode *first;
+        struct Snode *last;
         int iCount;
 
         SinglyCL()
@@ -34,7 +31,7 @@ class SinglyCL
 
         void InsertFirst(int iNo)
         {
-            PNODE newn = new NODE;
+            struct Snode *newn = new Snode;
             newn->data = iNo;
             newn->next = NULL;
 
@@ -54,7 +51,7 @@ class SinglyCL
 
         void InsertLast(int iNo)
         {
-            PNODE newn = new NODE;
+            struct Snode *newn = new Snode;
             newn->data = iNo;
             newn->next = NULL;
 
@@ -74,7 +71,7 @@ class SinglyCL
 
         void InsertAtPos(int iNo, int iPos)
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
             int i = 0;
 
             if((iPos < 1) || (iPos > iCount + 1))
@@ -94,7 +91,7 @@ class SinglyCL
             else
             {
                 temp = first;
-                PNODE newn = new NODE;
+                struct Snode *newn = new Snode;
                 newn->data = iNo;
                 newn->next = NULL;
 
@@ -135,7 +132,7 @@ class SinglyCL
 
         void DeleteLast()
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
 
             if((first == NULL) && (last == NULL))
             {
@@ -168,8 +165,8 @@ class SinglyCL
 
         void DeleteAtPos(int iPos)
         {
-            PNODE temp = NULL;
-            PNODE target = NULL;
+            struct Snode *temp = NULL;
+            struct Snode *target = NULL;
 
             int i = 0;
 
@@ -206,7 +203,7 @@ class SinglyCL
 
         void Display()
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
             temp = first;
 
             if((first == NULL) || (last == NULL))

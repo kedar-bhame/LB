@@ -1,5 +1,5 @@
 // StackX
-// copy of program591.cpp
+// copy of Stack.cpp
 // Done
 // Done Snode
 #include<iostream>

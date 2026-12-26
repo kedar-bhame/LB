@@ -1,5 +1,5 @@
 // QueueX
-// copy of program586.cpp
+// copy of Queue.cpp
 // Done
 // Done Snode
 

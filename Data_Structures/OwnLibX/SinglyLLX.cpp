@@ -1,5 +1,5 @@
 // SinglyLLX
-// program525.cpp
+// copy of SinglyLL.cpp
 // Done
 // Done Snode
 #include<iostream>
@@ -9,17 +9,14 @@ using namespace std;
 struct Snode
 {
     int data;
-    struct Snode * next;
+    struct Snode *next;
 };
-
-typedef struct Snode NODE;
-typedef struct Snode* PNODE;
 
 #pragma pack(1)
 class SinglyLL
 {
     public:
-        PNODE first;
+        struct Snode *first;
         int iCount;
 
         SinglyLL()
@@ -31,9 +28,9 @@ class SinglyLL
 
         void InsertFirst(int iNo)
         {
-            PNODE newn = NULL;
+            struct Snode *newn = NULL;
 
-            newn = new NODE;
+            newn = new Snode;
 
             newn->data = iNo;
             newn->next = NULL;
@@ -52,10 +49,10 @@ class SinglyLL
 
         void InsertLast(int iNo)
         {
-            PNODE newn = NULL;
-            PNODE temp= NULL;
+            struct Snode *newn = NULL;
+            struct Snode *temp= NULL;
 
-            newn = new NODE;
+            newn = new Snode;
 
             newn->data = iNo;
             newn->next = NULL;
@@ -80,8 +77,8 @@ class SinglyLL
 
         void InsertAtPos(int iNo, int iPos)
         {
-            PNODE temp = NULL;
-            PNODE newn = NULL;
+            struct Snode *temp = NULL;
+            struct Snode *newn = NULL;
             int i = 0;
 
             if((iPos < 1) || (iPos > iCount + 1))
@@ -102,7 +99,7 @@ class SinglyLL
             {
                 temp = first;
                 
-                newn = new NODE;
+                newn = new Snode;
                 newn->data = iNo;
                 newn->next = NULL;
 
@@ -120,7 +117,7 @@ class SinglyLL
 
         void DeleteFirst()
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
             
             if(first == NULL)   // LL is empty
             {
@@ -144,7 +141,7 @@ class SinglyLL
 
         void DeleteLast()
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
             
             if(first == NULL)   // LL is empty
             {
@@ -173,8 +170,9 @@ class SinglyLL
 
         void DeleteAtPos(int iPos)
         {
-            PNODE temp = NULL;
-            PNODE target = NULL;
+            struct Snode *temp = NULL;
+            struct Snode *target = NULL;
+
             int i = 0;
 
             if((iPos < 1) || (iPos > iCount))
@@ -210,7 +208,7 @@ class SinglyLL
 
         void Display()
         {
-            PNODE temp = NULL;
+            struct Snode *temp = NULL;
             temp = first;
 
             while(temp != NULL)

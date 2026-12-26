@@ -1,5 +1,5 @@
 // DoublyCLX 
-// copy of program553.cpp
+// copy of DoublyCL.cpp
 // Done
 // Done Dnode
 
@@ -7,20 +7,20 @@
 using namespace std;
 
 #pragma pack(1)
-typedef struct Dnode
+struct Dnode
 {
     int data;
     struct Dnode *next;
     struct Dnode *prev;
-}NODE, *PNODE, **PPNODE;
+};
 
 #pragma pack(1)
 class DoublyCL
 {
             public:
                 
-            PNODE first;
-            PNODE last;
+            struct Dnode *first;
+            struct Dnode *last;
             int iCount;
 
             DoublyCL()
@@ -32,7 +32,7 @@ class DoublyCL
 
             void InsertFirst(int iNo)
             {
-                PNODE newn = new NODE;
+                struct Dnode *newn = new Dnode;
                 newn->data = iNo;
                 newn->next = NULL;
                 newn->prev = NULL;
@@ -56,7 +56,7 @@ class DoublyCL
             
             void InsertLast(int iNo)
             {
-                PNODE newn = new NODE;
+                struct Dnode *newn = new Dnode;
                 newn->data = iNo;
                 newn->next = NULL;
                 newn->prev = NULL;
@@ -79,7 +79,7 @@ class DoublyCL
 
             void InsertAtPos(int iNo, int iPos)
             {
-                PNODE temp = NULL;
+                struct Dnode *temp = NULL;
                 int iSize = 0, i = 0;
                 iSize = Count();
 
@@ -100,7 +100,7 @@ class DoublyCL
                 else
                 {
                     temp = first;
-                    PNODE newn = new NODE;
+                    struct Dnode *newn = new Dnode;
                     newn->data = iNo;
                     newn->next = NULL;
                     newn->prev = NULL;
@@ -167,7 +167,7 @@ class DoublyCL
 
             void DeleteAtPos(int iPos)
             {
-                PNODE temp = NULL;
+                struct Dnode *temp = NULL;
                 int iSize = 0, i = 0;
                 iSize = Count();
 
@@ -203,7 +203,7 @@ class DoublyCL
 
             void Display()
             {
-                PNODE temp = NULL;
+                struct Dnode *temp = NULL;
                 temp = first;
 
                 do

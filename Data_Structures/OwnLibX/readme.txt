@@ -1,4 +1,4 @@
-This folder named as "OwnLibXX" is improved version of "OwnLibX" folder.
+This folder named as "OwnLibX" is improved version of "OwnLib" folder.
 which has 6 program as mention below. 
 
 improvements - two(3)
@@ -18,7 +18,7 @@ struct Dnode
     struct Dnode *prev;
 };
 
-3   need to remove typedef(pending)
+3   removed typedef
 
 
 Sr  previous       current file

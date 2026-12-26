@@ -1,5 +1,5 @@
 // DoublyLLX
-// copy of program526.cpp
+// copy of DoublyLL.cpp
 // Done
 // Done Dnode
 
@@ -14,14 +14,11 @@ struct Dnode
     struct Dnode *prev;
 };
 
-typedef struct Dnode NODE;
-typedef struct Dnode* PNODE;
-
 #pragma pack(1)
 class DoublyLL
 {
     public:
-        PNODE first;
+        struct Dnode *first;
         int iCount;
 
         DoublyLL()
@@ -33,7 +30,7 @@ class DoublyLL
 
         void InsertFirst(int iNo)
         {
-            PNODE newn = new NODE;
+            struct Dnode *newn = new Dnode;
             newn->data = iNo;
             newn->next = NULL;
             newn->prev = NULL;
@@ -54,8 +51,8 @@ class DoublyLL
 
         void InsertLast(int iNo)
         {
-            PNODE temp = NULL;
-            PNODE newn = new NODE;
+            struct Dnode *temp = NULL;
+            struct Dnode *newn = new Dnode;
             newn->data = iNo;
             newn->next = NULL;
             newn->prev = NULL;
@@ -80,7 +77,7 @@ class DoublyLL
 
         void InsertAtPos(int iNo, int iPos)
         {
-            PNODE temp = NULL;
+            struct Dnode *temp = NULL;
             int i = 0;
 
             if((iPos < 1) || (iPos > iCount + 1))
@@ -101,7 +98,7 @@ class DoublyLL
             {
                 temp = first;
 
-                PNODE newn = new NODE;
+                struct Dnode *newn = new Dnode;
                 newn->data = iNo;
                 newn->next = NULL;
                 newn->prev = NULL;
@@ -142,7 +139,7 @@ class DoublyLL
 
         void DeleteLast()
         {
-            PNODE temp = NULL;
+            struct Dnode *temp = NULL;
 
             if(first == NULL)
             {
@@ -169,7 +166,7 @@ class DoublyLL
 
         void DeleteAtPos(int iPos)
         {
-            PNODE temp = NULL;
+            struct Dnode *temp = NULL;
             int i = 0;
 
             if((iPos < 1) || (iPos > iCount))
@@ -204,7 +201,7 @@ class DoublyLL
 
         void Display()
         {
-            PNODE temp = NULL;
+            struct Dnode *temp = NULL;
             temp = first;
             
             cout<<"NULL <=> ";
